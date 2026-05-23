@@ -1,0 +1,32 @@
+body {
+  position: relative;
+  margin: 0;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+body::before {
+  content: "";
+  background-image: url(images/d3ac9d41266c528c1aeeefe4fa59cdcf.jpg);
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  opacity: 0.8; /* درجة الشفافية */
+  z-index: -1;
+}
+
+/* محتوى الصفحة */
+.content {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.507); /* خلفية شبه شفافة للمحتوى */
+  padding: 20px;
+  border-radius: 16px;
+}
+#prayerTimes{
+     background-color: rgba(255, 255, 255, 0.507);
+}
